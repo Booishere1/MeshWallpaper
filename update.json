@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.4.0",
+  "latest_version": "1.4.1",
   "force_update": false,
-  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.4.0/Mesh-Wallpaper-Setup-1.4.0.exe",
-  "release_notes": "Improved Windows desktop compatibility, automatic wallpaper recovery, a new Arabic and English interface, and in-app installation for future updates. Run this installer once to upgrade.",
-  "sha256": "418c494fba49ab2609ceca5ca207cec9ec240f64b8a625cf689cd9bdcf1299fb"
+  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.4.1/Mesh-Wallpaper-Setup-1.4.1.exe",
+  "release_notes": "Fixes off-screen wallpapers on mirrored Windows desktops. Mesh tries alternate desktop layers, shows error details, and matches artwork and text size across standard and ultrawide displays in Repeat mode.",
+  "sha256": "894e448b739c4b75845b54bf29a9f847b3e1e9d908a69af35427aa826675ad55"
 }
