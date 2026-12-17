@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.3.1",
+  "latest_version": "1.3.2",
   "force_update": false,
   "update_url": "https://github.com/Booishere1/MeshWallpaper-Downloads/releases/latest",
-  "release_notes": "Eight new animated wallpapers in the original Mesh style. Open Wallpapers to preview and select a design. Your existing wallpaper and settings stay in place. Sign in to GitHub with an authorized account to download the installer."
+  "release_notes": "Mesh now checks for updates automatically when you open the app. A new banner offers Update now or Later. No setup is needed. Sign in with an authorized GitHub account to download the private installer."
 }
