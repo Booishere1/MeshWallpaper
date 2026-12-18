@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.5.0",
+  "latest_version": "1.7.1",
   "force_update": false,
-  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.5.0/Mesh-Wallpaper-Setup-1.5.0.exe",
-  "release_notes": "Nine new animated wallpapers, a searchable library, favorites, a larger preview, shuffle and keyboard controls.",
-  "sha256": "0816be6ab608b0c133da12c260f4658884c6df70a0892c66093a3e8b77918e02"
+  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.7.1/Mesh-Wallpaper-Setup-1.7.1.exe",
+  "release_notes": "Wallpaper thumbnails now show their colors. Use the arrow beside Pause to open timers and automatic pause settings.",
+  "sha256": "5095b7981b2994db0c21224839a15671d4e6cd88b2c46bff1a3c2e026a6226c4"
 }
