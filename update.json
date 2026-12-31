@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.8.0",
+  "latest_version": "1.8.1",
   "force_update": false,
-  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.8.0/Mesh-Wallpaper-Setup-1.8.0.exe",
-  "release_notes": "بطاقة تشغيل دائمة مع التحكم بالحجم والمكان، وثلاث خلفيات 8K بفتح Classic. يلزم الإنترنت عند أول فتح لكل صورة.\nNow Playing with positioning, playback controls and three 8K Classic wallpapers. Internet required on first preview.",
-  "sha256": "5b90353446ffb06cf224eeaa05e871b1273d419b6dbc464e92a0134ee145b0c5"
+  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.8.1/Mesh-Wallpaper-Setup-1.8.1.exe",
+  "release_notes": "إزالة الشرائط الجانبية من خلفيات Classic الثلاث على الشاشات العريضة. اختر «تلقائي» للحفاظ على نسب الشخصية في الوضعين الأفقي والعمودي.\nRemoves side bars from the three Classic photos on wide displays. Adaptive framing keeps subjects in proportion in landscape and portrait.",
+  "sha256": "5633fa60d32c684417f3becdd8502e2b1ebbab23489a2133a1f2759532608732"
 }
