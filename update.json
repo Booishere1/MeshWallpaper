@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.7.1",
+  "latest_version": "1.8.0",
   "force_update": false,
-  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.7.1/Mesh-Wallpaper-Setup-1.7.1.exe",
-  "release_notes": "Wallpaper thumbnails now show their colors. Use the arrow beside Pause to open timers and automatic pause settings.",
-  "sha256": "5095b7981b2994db0c21224839a15671d4e6cd88b2c46bff1a3c2e026a6226c4"
+  "update_url": "https://github.com/Booishere1/MeshWallpaper/releases/download/v1.8.0/Mesh-Wallpaper-Setup-1.8.0.exe",
+  "release_notes": "بطاقة تشغيل دائمة مع التحكم بالحجم والمكان، وثلاث خلفيات 8K بفتح Classic. يلزم الإنترنت عند أول فتح لكل صورة.\nNow Playing with positioning, playback controls and three 8K Classic wallpapers. Internet required on first preview.",
+  "sha256": "5b90353446ffb06cf224eeaa05e871b1273d419b6dbc464e92a0134ee145b0c5"
 }
